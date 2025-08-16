@@ -1,0 +1,6068 @@
+[
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.14 -> 192.168.1.10",
+    "src_ip": "192.168.2.14",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.17 -> 192.168.1.10",
+    "src_ip": "192.168.2.17",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.19 -> 192.168.1.10",
+    "src_ip": "192.168.2.19",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.14 -> 192.168.1.10",
+    "src_ip": "192.168.2.14",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.17 -> 192.168.1.10",
+    "src_ip": "192.168.2.17",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.15 -> 192.168.1.10",
+    "src_ip": "192.168.2.15",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.13 -> 192.168.1.10",
+    "src_ip": "192.168.2.13",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.14 -> 192.168.1.10",
+    "src_ip": "192.168.2.14",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.15 -> 192.168.1.10",
+    "src_ip": "192.168.2.15",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.17 -> 192.168.1.10",
+    "src_ip": "192.168.2.17",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.18 -> 192.168.1.10",
+    "src_ip": "192.168.2.18",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.12 -> 192.168.1.10",
+    "src_ip": "192.168.2.12",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.14 -> 192.168.1.10",
+    "src_ip": "192.168.2.14",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.17 -> 192.168.1.10",
+    "src_ip": "192.168.2.17",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.11 -> 192.168.1.10",
+    "src_ip": "192.168.2.11",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.15 -> 192.168.1.10",
+    "src_ip": "192.168.2.15",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.12 -> 192.168.1.10",
+    "src_ip": "192.168.2.12",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.13 -> 192.168.1.10",
+    "src_ip": "192.168.2.13",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.19 -> 192.168.1.10",
+    "src_ip": "192.168.2.19",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.13 -> 192.168.1.10",
+    "src_ip": "192.168.2.13",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.17 -> 192.168.1.10",
+    "src_ip": "192.168.2.17",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.18 -> 192.168.1.10",
+    "src_ip": "192.168.2.18",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.10 -> 192.168.1.10",
+    "src_ip": "192.168.2.10",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.15 -> 192.168.1.10",
+    "src_ip": "192.168.2.15",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.13 -> 192.168.1.10",
+    "src_ip": "192.168.2.13",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.17 -> 192.168.1.10",
+    "src_ip": "192.168.2.17",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.10 -> 192.168.1.10",
+    "src_ip": "192.168.2.10",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.11 -> 192.168.1.10",
+    "src_ip": "192.168.2.11",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.12 -> 192.168.1.10",
+    "src_ip": "192.168.2.12",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.18 -> 192.168.1.10",
+    "src_ip": "192.168.2.18",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.10 -> 192.168.1.10",
+    "src_ip": "192.168.2.10",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.11 -> 192.168.1.10",
+    "src_ip": "192.168.2.11",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.14 -> 192.168.1.10",
+    "src_ip": "192.168.2.14",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.12 -> 192.168.1.10",
+    "src_ip": "192.168.2.12",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.18 -> 192.168.1.10",
+    "src_ip": "192.168.2.18",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.11 -> 192.168.1.10",
+    "src_ip": "192.168.2.11",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.16 -> 192.168.1.10",
+    "src_ip": "192.168.2.16",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.14 -> 192.168.1.10",
+    "src_ip": "192.168.2.14",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.17 -> 192.168.1.10",
+    "src_ip": "192.168.2.17",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.12 -> 192.168.1.10",
+    "src_ip": "192.168.2.12",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.16 -> 192.168.1.10",
+    "src_ip": "192.168.2.16",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.18 -> 192.168.1.10",
+    "src_ip": "192.168.2.18",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.17 -> 192.168.1.10",
+    "src_ip": "192.168.2.17",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.13 -> 192.168.1.10",
+    "src_ip": "192.168.2.13",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.18 -> 192.168.1.10",
+    "src_ip": "192.168.2.18",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.19 -> 192.168.1.10",
+    "src_ip": "192.168.2.19",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.15 -> 192.168.1.10",
+    "src_ip": "192.168.2.15",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.15 -> 192.168.1.10",
+    "src_ip": "192.168.2.15",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.13 -> 192.168.1.10",
+    "src_ip": "192.168.2.13",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.15 -> 192.168.1.10",
+    "src_ip": "192.168.2.15",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.10 -> 192.168.1.10",
+    "src_ip": "192.168.2.10",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.11 -> 192.168.1.10",
+    "src_ip": "192.168.2.11",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.14 -> 192.168.1.10",
+    "src_ip": "192.168.2.14",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.13 -> 192.168.1.10",
+    "src_ip": "192.168.2.13",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.12 -> 192.168.1.10",
+    "src_ip": "192.168.2.12",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.14 -> 192.168.1.10",
+    "src_ip": "192.168.2.14",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.16 -> 192.168.1.10",
+    "src_ip": "192.168.2.16",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.10 -> 192.168.1.10",
+    "src_ip": "192.168.2.10",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.14 -> 192.168.1.10",
+    "src_ip": "192.168.2.14",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.10 -> 192.168.1.10",
+    "src_ip": "192.168.2.10",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.12 -> 192.168.1.10",
+    "src_ip": "192.168.2.12",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.6 (count: 11)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.18 -> 192.168.1.10",
+    "src_ip": "192.168.2.18",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.13 -> 192.168.1.10",
+    "src_ip": "192.168.2.13",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.14 -> 192.168.1.10",
+    "src_ip": "192.168.2.14",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.16 -> 192.168.1.10",
+    "src_ip": "192.168.2.16",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.10 -> 192.168.1.10",
+    "src_ip": "192.168.2.10",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.11 -> 192.168.1.10",
+    "src_ip": "192.168.2.11",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.18 -> 192.168.1.10",
+    "src_ip": "192.168.2.18",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.19 -> 192.168.1.10",
+    "src_ip": "192.168.2.19",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.12 -> 192.168.1.10",
+    "src_ip": "192.168.2.12",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.17 -> 192.168.1.10",
+    "src_ip": "192.168.2.17",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.18 -> 192.168.1.10",
+    "src_ip": "192.168.2.18",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.12 -> 192.168.1.10",
+    "src_ip": "192.168.2.12",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.15 -> 192.168.1.10",
+    "src_ip": "192.168.2.15",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.10 -> 192.168.1.10",
+    "src_ip": "192.168.2.10",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.14 (count: 11)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.14 -> 192.168.1.10",
+    "src_ip": "192.168.2.14",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.6 (count: 12)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.11 -> 192.168.1.10",
+    "src_ip": "192.168.2.11",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.12 -> 192.168.1.10",
+    "src_ip": "192.168.2.12",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.18 -> 192.168.1.10",
+    "src_ip": "192.168.2.18",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.12 (count: 11)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.12 -> 192.168.1.10",
+    "src_ip": "192.168.2.12",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.18 (count: 11)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.18 -> 192.168.1.10",
+    "src_ip": "192.168.2.18",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.6 (count: 13)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.14 (count: 12)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.14 -> 192.168.1.10",
+    "src_ip": "192.168.2.14",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.14 (count: 13)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.14 -> 192.168.1.10",
+    "src_ip": "192.168.2.14",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.6 (count: 14)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.13 -> 192.168.1.10",
+    "src_ip": "192.168.2.13",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.16 -> 192.168.1.10",
+    "src_ip": "192.168.2.16",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.17 -> 192.168.1.10",
+    "src_ip": "192.168.2.17",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.19 -> 192.168.1.10",
+    "src_ip": "192.168.2.19",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.10 -> 192.168.1.10",
+    "src_ip": "192.168.2.10",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.16 -> 192.168.1.10",
+    "src_ip": "192.168.2.16",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.10 -> 192.168.1.10",
+    "src_ip": "192.168.2.10",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.11 -> 192.168.1.10",
+    "src_ip": "192.168.2.11",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.14 (count: 14)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.14 -> 192.168.1.10",
+    "src_ip": "192.168.2.14",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.5 (count: 11)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.13 -> 192.168.1.10",
+    "src_ip": "192.168.2.13",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.14 (count: 15)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.14 -> 192.168.1.10",
+    "src_ip": "192.168.2.14",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.15 -> 192.168.1.10",
+    "src_ip": "192.168.2.15",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.15 -> 192.168.1.10",
+    "src_ip": "192.168.2.15",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.12 (count: 12)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.12 -> 192.168.1.10",
+    "src_ip": "192.168.2.12",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.14 (count: 16)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.14 -> 192.168.1.10",
+    "src_ip": "192.168.2.14",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.15 (count: 11)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.15 -> 192.168.1.10",
+    "src_ip": "192.168.2.15",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.10 (count: 11)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.10 -> 192.168.1.10",
+    "src_ip": "192.168.2.10",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.11 -> 192.168.1.10",
+    "src_ip": "192.168.2.11",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.5 (count: 12)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.19 -> 192.168.1.10",
+    "src_ip": "192.168.2.19",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.12 (count: 13)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.12 -> 192.168.1.10",
+    "src_ip": "192.168.2.12",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.13 (count: 11)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.13 -> 192.168.1.10",
+    "src_ip": "192.168.2.13",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.13 (count: 12)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.13 -> 192.168.1.10",
+    "src_ip": "192.168.2.13",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.14 (count: 17)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.14 -> 192.168.1.10",
+    "src_ip": "192.168.2.14",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.16 -> 192.168.1.10",
+    "src_ip": "192.168.2.16",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.14 (count: 18)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.14 -> 192.168.1.10",
+    "src_ip": "192.168.2.14",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.18 (count: 12)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.18 -> 192.168.1.10",
+    "src_ip": "192.168.2.18",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.17 (count: 11)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.17 -> 192.168.1.10",
+    "src_ip": "192.168.2.17",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.18 (count: 13)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.18 -> 192.168.1.10",
+    "src_ip": "192.168.2.18",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.19 -> 192.168.1.10",
+    "src_ip": "192.168.2.19",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.11 -> 192.168.1.10",
+    "src_ip": "192.168.2.11",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.16 -> 192.168.1.10",
+    "src_ip": "192.168.2.16",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.11 (count: 11)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.11 -> 192.168.1.10",
+    "src_ip": "192.168.2.11",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.5 (count: 13)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.6 (count: 15)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.7 (count: 11)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.15 (count: 12)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.15 -> 192.168.1.10",
+    "src_ip": "192.168.2.15",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.6 (count: 16)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.17 (count: 12)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.17 -> 192.168.1.10",
+    "src_ip": "192.168.2.17",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.18 (count: 14)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.18 -> 192.168.1.10",
+    "src_ip": "192.168.2.18",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.17 (count: 13)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.17 -> 192.168.1.10",
+    "src_ip": "192.168.2.17",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.18 (count: 15)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.18 -> 192.168.1.10",
+    "src_ip": "192.168.2.18",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.19 -> 192.168.1.10",
+    "src_ip": "192.168.2.19",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.10 (count: 12)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.10 -> 192.168.1.10",
+    "src_ip": "192.168.2.10",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.11 (count: 12)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.11 -> 192.168.1.10",
+    "src_ip": "192.168.2.11",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.14 (count: 19)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.14 -> 192.168.1.10",
+    "src_ip": "192.168.2.14",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.18 (count: 16)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.18 -> 192.168.1.10",
+    "src_ip": "192.168.2.18",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.19 -> 192.168.1.10",
+    "src_ip": "192.168.2.19",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.10 (count: 13)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.10 -> 192.168.1.10",
+    "src_ip": "192.168.2.10",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.17 (count: 14)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.17 -> 192.168.1.10",
+    "src_ip": "192.168.2.17",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.19 -> 192.168.1.10",
+    "src_ip": "192.168.2.19",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.6 (count: 17)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.12 (count: 14)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.12 -> 192.168.1.10",
+    "src_ip": "192.168.2.12",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.12 (count: 15)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.12 -> 192.168.1.10",
+    "src_ip": "192.168.2.12",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.18 (count: 17)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.18 -> 192.168.1.10",
+    "src_ip": "192.168.2.18",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.19 (count: 11)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.19 -> 192.168.1.10",
+    "src_ip": "192.168.2.19",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.13 (count: 13)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.13 -> 192.168.1.10",
+    "src_ip": "192.168.2.13",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.14 (count: 20)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.14 -> 192.168.1.10",
+    "src_ip": "192.168.2.14",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.8 (count: 11)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.10 (count: 14)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.10 -> 192.168.1.10",
+    "src_ip": "192.168.2.10",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.14 (count: 21)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.14 -> 192.168.1.10",
+    "src_ip": "192.168.2.14",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.15 (count: 13)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.15 -> 192.168.1.10",
+    "src_ip": "192.168.2.15",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.8 (count: 12)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.12 (count: 16)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.12 -> 192.168.1.10",
+    "src_ip": "192.168.2.12",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.14 (count: 22)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.14 -> 192.168.1.10",
+    "src_ip": "192.168.2.14",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.12 (count: 17)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.12 -> 192.168.1.10",
+    "src_ip": "192.168.2.12",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.7 (count: 12)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.11 (count: 13)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.11 -> 192.168.1.10",
+    "src_ip": "192.168.2.11",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.12 (count: 18)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.12 -> 192.168.1.10",
+    "src_ip": "192.168.2.12",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.14 (count: 23)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.14 -> 192.168.1.10",
+    "src_ip": "192.168.2.14",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.18 (count: 18)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.18 -> 192.168.1.10",
+    "src_ip": "192.168.2.18",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.10 (count: 15)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.10 -> 192.168.1.10",
+    "src_ip": "192.168.2.10",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.8 (count: 13)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.17 (count: 15)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.17 -> 192.168.1.10",
+    "src_ip": "192.168.2.17",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.8 (count: 14)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.19 (count: 12)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.19 -> 192.168.1.10",
+    "src_ip": "192.168.2.19",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.12 (count: 19)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.12 -> 192.168.1.10",
+    "src_ip": "192.168.2.12",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.13 (count: 14)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.13 -> 192.168.1.10",
+    "src_ip": "192.168.2.13",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.14 (count: 24)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.14 -> 192.168.1.10",
+    "src_ip": "192.168.2.14",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.10 (count: 16)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.10 -> 192.168.1.10",
+    "src_ip": "192.168.2.10",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.7 (count: 13)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.16 -> 192.168.1.10",
+    "src_ip": "192.168.2.16",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.8 (count: 15)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.19 (count: 13)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.19 -> 192.168.1.10",
+    "src_ip": "192.168.2.19",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.7 (count: 14)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.7 (count: 15)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.18 (count: 19)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.18 -> 192.168.1.10",
+    "src_ip": "192.168.2.18",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.5 (count: 14)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.8 (count: 16)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.15 (count: 14)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.15 -> 192.168.1.10",
+    "src_ip": "192.168.2.15",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.16 -> 192.168.1.10",
+    "src_ip": "192.168.2.16",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.10 (count: 17)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.10 -> 192.168.1.10",
+    "src_ip": "192.168.2.10",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.8 (count: 17)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.10 (count: 18)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.10 -> 192.168.1.10",
+    "src_ip": "192.168.2.10",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.7 (count: 16)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.8 (count: 18)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.9 (count: 11)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.16 (count: 11)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.16 -> 192.168.1.10",
+    "src_ip": "192.168.2.16",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.7 (count: 17)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.5 (count: 15)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.13 (count: 15)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.13 -> 192.168.1.10",
+    "src_ip": "192.168.2.13",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.5 (count: 16)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.7 (count: 18)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.10 (count: 19)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.10 -> 192.168.1.10",
+    "src_ip": "192.168.2.10",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.11 (count: 14)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.11 -> 192.168.1.10",
+    "src_ip": "192.168.2.11",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.13 (count: 16)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.13 -> 192.168.1.10",
+    "src_ip": "192.168.2.13",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.17 (count: 16)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.17 -> 192.168.1.10",
+    "src_ip": "192.168.2.17",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.10 (count: 20)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.10 -> 192.168.1.10",
+    "src_ip": "192.168.2.10",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.6 (count: 18)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.7 (count: 19)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.8 (count: 19)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.10 (count: 21)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.10 -> 192.168.1.10",
+    "src_ip": "192.168.2.10",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.8 (count: 20)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.17 (count: 17)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.17 -> 192.168.1.10",
+    "src_ip": "192.168.2.17",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.5 (count: 17)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.18 (count: 20)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.18 -> 192.168.1.10",
+    "src_ip": "192.168.2.18",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.5 (count: 18)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.16 (count: 12)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.16 -> 192.168.1.10",
+    "src_ip": "192.168.2.16",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.17 (count: 18)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.17 -> 192.168.1.10",
+    "src_ip": "192.168.2.17",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.8 (count: 21)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.10 (count: 22)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.10 -> 192.168.1.10",
+    "src_ip": "192.168.2.10",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.12 (count: 20)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.12 -> 192.168.1.10",
+    "src_ip": "192.168.2.12",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.9 (count: 12)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.5 (count: 19)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.16 (count: 13)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.16 -> 192.168.1.10",
+    "src_ip": "192.168.2.16",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.17 (count: 19)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.17 -> 192.168.1.10",
+    "src_ip": "192.168.2.17",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.8 (count: 22)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.10 (count: 23)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.10 -> 192.168.1.10",
+    "src_ip": "192.168.2.10",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.7 (count: 20)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.9 (count: 13)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.5 (count: 20)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.7 (count: 21)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.8 (count: 23)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.14 (count: 25)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.14 -> 192.168.1.10",
+    "src_ip": "192.168.2.14",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.17 (count: 20)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.17 -> 192.168.1.10",
+    "src_ip": "192.168.2.17",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.10 (count: 24)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.10 -> 192.168.1.10",
+    "src_ip": "192.168.2.10",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.12 (count: 21)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.12 -> 192.168.1.10",
+    "src_ip": "192.168.2.12",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.9 (count: 14)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.6 (count: 19)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.6 -> 192.168.1.10",
+    "src_ip": "192.168.3.6",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.17 (count: 21)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.17 -> 192.168.1.10",
+    "src_ip": "192.168.2.17",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.5 (count: 21)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.9 (count: 15)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.8 (count: 24)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.18 (count: 21)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.18 -> 192.168.1.10",
+    "src_ip": "192.168.2.18",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.9 (count: 16)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.10 (count: 25)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.10 -> 192.168.1.10",
+    "src_ip": "192.168.2.10",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.7 (count: 22)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.18 (count: 22)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.18 -> 192.168.1.10",
+    "src_ip": "192.168.2.18",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.5 (count: 22)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.5 -> 192.168.1.10",
+    "src_ip": "192.168.3.5",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.14 (count: 26)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.14 -> 192.168.1.10",
+    "src_ip": "192.168.2.14",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.10 (count: 26)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.10 -> 192.168.1.10",
+    "src_ip": "192.168.2.10",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.11 (count: 15)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.11 -> 192.168.1.10",
+    "src_ip": "192.168.2.11",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.8 (count: 25)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.8 -> 192.168.1.10",
+    "src_ip": "192.168.3.8",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.18 (count: 23)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.18 -> 192.168.1.10",
+    "src_ip": "192.168.2.18",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.9 (count: 17)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.11 (count: 16)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.11 -> 192.168.1.10",
+    "src_ip": "192.168.2.11",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.7 (count: 23)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.7 -> 192.168.1.10",
+    "src_ip": "192.168.3.7",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.18 (count: 24)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.18 -> 192.168.1.10",
+    "src_ip": "192.168.2.18",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.10 (count: 27)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.10 -> 192.168.1.10",
+    "src_ip": "192.168.2.10",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.12 (count: 22)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.12 -> 192.168.1.10",
+    "src_ip": "192.168.2.12",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.9 (count: 18)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.18 (count: 25)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.18 -> 192.168.1.10",
+    "src_ip": "192.168.2.18",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.11 (count: 17)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.11 -> 192.168.1.10",
+    "src_ip": "192.168.2.11",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.15 (count: 15)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.15 -> 192.168.1.10",
+    "src_ip": "192.168.2.15",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.2.18 (count: 26)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.2.18 -> 192.168.1.10",
+    "src_ip": "192.168.2.18",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "POTENTIAL_HEAP_GROOMING",
+    "severity": "MEDIUM",
+    "message": "Excessive SMB connections from 192.168.3.9 (count: 19)",
+    "src_ip": "N/A",
+    "dst_ip": "N/A",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:31:26",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.3.9 -> 192.168.1.10",
+    "src_ip": "192.168.3.9",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  }
+]

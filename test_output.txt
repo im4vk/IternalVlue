@@ -1,0 +1,26 @@
+
+╔══════════════════════════════════════════════════════════════╗
+║                    EternalBlue Detector                     ║
+║              Educational Defense Tool v1.0                  ║
+║                                                              ║
+║  Analyzes network traffic for MS17-010 exploitation         ║
+║  patterns. For educational and defensive purposes only.      ║
+╚══════════════════════════════════════════════════════════════╝
+
+Analyzing PCAP file: comprehensive_eternalblue_test.pcap
+[MEDIUM] 2025-08-12 16:28:36 - SMBv1_NEGOTIATE: SMBv1 dialect negotiation detected: 192.168.1.200 -> 192.168.1.10
+[MEDIUM] 2025-08-12 16:28:36 - SMBv1_NEGOTIATE: SMBv1 dialect negotiation detected: 192.168.1.200 -> 192.168.1.10
+[MEDIUM] 2025-08-12 16:28:36 - SMBv1_NEGOTIATE: SMBv1 dialect negotiation detected: 192.168.1.200 -> 192.168.1.10
+[MEDIUM] 2025-08-12 16:28:36 - SMBv1_NEGOTIATE: SMBv1 dialect negotiation detected: 192.168.1.101 -> 192.168.1.10
+[HIGH] 2025-08-12 16:28:36 - SUSPICIOUS_TRANSACTION_SIZE: Suspicious SMB transaction size 4076 bytes: 192.168.1.101 -> 192.168.1.10
+[CRITICAL] 2025-08-12 16:28:36 - ETERNALBLUE_FEA_PATTERN: Potential EternalBlue FEA list pattern detected: 192.168.1.101 -> 192.168.1.10
+[CRITICAL] 2025-08-12 16:28:36 - KERNEL_SHELLCODE_PATTERN: Potential kernel shellcode pattern in SMB transaction: 192.168.1.101 -> 192.168.1.10
+
+═══ DETECTION STATISTICS ═══
+Total Packets Processed: 19
+SMB Packets: 7
+SMBv1 Packets: 4
+Suspicious Transactions: 1
+Alerts Generated: 7
+
+Alerts exported to: eternalblue_alerts_1754996316.json

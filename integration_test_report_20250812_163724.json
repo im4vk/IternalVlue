@@ -1,0 +1,54 @@
+{
+  "timestamp": "20250812_163724",
+  "results": {
+    "JSON Alerts Format": {
+      "status": "PASS",
+      "alerts_count": 7,
+      "file": "eternalblue_alerts_1754996230.json",
+      "sample_alert": {
+        "timestamp": "2025-08-12 16:27:10",
+        "type": "SMBv1_NEGOTIATE",
+        "severity": "MEDIUM",
+        "message": "SMBv1 dialect negotiation detected: 192.168.1.200 -> 192.168.1.10",
+        "src_ip": "192.168.1.200",
+        "dst_ip": "192.168.1.10",
+        "protocol": "SMB"
+      }
+    },
+    "Suricata Rules": {
+      "status": "PASS",
+      "total_rules": 6,
+      "valid_rules": 6,
+      "errors": []
+    },
+    "Elastic SIEM Queries": {
+      "status": "PASS",
+      "total_rules": 3,
+      "valid_rules": 3,
+      "errors": []
+    },
+    "Splunk Queries": {
+      "status": "PASS",
+      "total_queries": 4,
+      "valid_queries": 4,
+      "errors": []
+    },
+    "YARA Rules": {
+      "status": "PASS",
+      "rule_count": 2,
+      "yara_available": false
+    },
+    "Sigma Rules": {
+      "status": "PASS",
+      "total_rules": 2,
+      "valid_rules": 2,
+      "errors": []
+    }
+  },
+  "summary": {
+    "total_tests": 6,
+    "passed": 6,
+    "partial": 0,
+    "failed": 0
+  }
+}

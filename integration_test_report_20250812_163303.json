@@ -1,0 +1,60 @@
+{
+  "timestamp": "20250812_163303",
+  "results": {
+    "JSON Alerts Format": {
+      "status": "PASS",
+      "alerts_count": 7,
+      "file": "eternalblue_alerts_1754996230.json",
+      "sample_alert": {
+        "timestamp": "2025-08-12 16:27:10",
+        "type": "SMBv1_NEGOTIATE",
+        "severity": "MEDIUM",
+        "message": "SMBv1 dialect negotiation detected: 192.168.1.200 -> 192.168.1.10",
+        "src_ip": "192.168.1.200",
+        "dst_ip": "192.168.1.10",
+        "protocol": "SMB"
+      }
+    },
+    "Suricata Rules": {
+      "status": "PASS",
+      "total_rules": 6,
+      "valid_rules": 6,
+      "errors": []
+    },
+    "Elastic SIEM Queries": {
+      "status": "PASS",
+      "total_rules": 3,
+      "valid_rules": 3,
+      "errors": []
+    },
+    "Splunk Queries": {
+      "status": "PARTIAL",
+      "total_queries": 5,
+      "valid_queries": 0,
+      "errors": [
+        "Query 1 doesn't start with index=",
+        "Query 2 doesn't start with index=",
+        "Query 3 doesn't start with index=",
+        "Query 4 doesn't start with index=",
+        "Query 5 doesn't start with index="
+      ]
+    },
+    "YARA Rules": {
+      "status": "PASS",
+      "rule_count": 2,
+      "yara_available": false
+    },
+    "Sigma Rules": {
+      "status": "PASS",
+      "total_rules": 2,
+      "valid_rules": 2,
+      "errors": []
+    }
+  },
+  "summary": {
+    "total_tests": 6,
+    "passed": 5,
+    "partial": 1,
+    "failed": 0
+  }
+}

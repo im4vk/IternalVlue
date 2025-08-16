@@ -1,0 +1,65 @@
+[
+  {
+    "timestamp": "2025-08-12 16:27:40",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.1.200 -> 192.168.1.10",
+    "src_ip": "192.168.1.200",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:27:40",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.1.200 -> 192.168.1.10",
+    "src_ip": "192.168.1.200",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:27:40",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.1.200 -> 192.168.1.10",
+    "src_ip": "192.168.1.200",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:27:40",
+    "type": "SMBv1_NEGOTIATE",
+    "severity": "MEDIUM",
+    "message": "SMBv1 dialect negotiation detected: 192.168.1.101 -> 192.168.1.10",
+    "src_ip": "192.168.1.101",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:27:40",
+    "type": "SUSPICIOUS_TRANSACTION_SIZE",
+    "severity": "HIGH",
+    "message": "Suspicious SMB transaction size 4076 bytes: 192.168.1.101 -> 192.168.1.10",
+    "src_ip": "192.168.1.101",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:27:40",
+    "type": "ETERNALBLUE_FEA_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential EternalBlue FEA list pattern detected: 192.168.1.101 -> 192.168.1.10",
+    "src_ip": "192.168.1.101",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  },
+  {
+    "timestamp": "2025-08-12 16:27:40",
+    "type": "KERNEL_SHELLCODE_PATTERN",
+    "severity": "CRITICAL",
+    "message": "Potential kernel shellcode pattern in SMB transaction: 192.168.1.101 -> 192.168.1.10",
+    "src_ip": "192.168.1.101",
+    "dst_ip": "192.168.1.10",
+    "protocol": "SMB"
+  }
+]
